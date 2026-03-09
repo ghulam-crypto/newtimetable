@@ -179,7 +179,7 @@ function App() {
           } else {
             // fallback: any available teacher for this class
             const fb=all.find(s=>{
-              const tx=teachers.find(x=>x.name===ca[s]);
+              const tx=teachers.find(x=>x.name===ca[s]); 
               return tx&&!busy.has(tx.id)&&teacherCount[tx.id]<4;
             });
             if(fb){
